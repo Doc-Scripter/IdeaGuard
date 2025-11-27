@@ -1,18 +1,18 @@
 ***
 
-# PromptSafe Studio
+# IdeaGuard
 
 Private‑first brainstorming web application that lets you ideate with LLMs **without exposing your real IP, clients, or internal architecture**.
 
-PromptSafe Studio sits between your local ideas and external LLM APIs. It redacts and abstracts sensitive details on your machine, sends only anonymized prompts to upstream models, then compiles the results back into structured feature ideas, risks, and next steps.
+IdeaGuard sits between your local ideas and external LLM APIs. It redacts and abstracts sensitive details on your machine, sends only anonymized prompts to upstream models, then compiles the results back into structured feature ideas, risks, and next steps.
 
 ***
 
-## Why PromptSafe Studio
+## Why IdeaGuard
 
 Founders, PMs, and engineers increasingly rely on LLMs to brainstorm products, features, and architectures—but raw prompts often contain: internal project codenames, client names, URLs, repo paths, metrics, experiments, and other IP you do not want to hand to third‑party APIs.
 
-PromptSafe Studio gives you a **safe “IP brain” on your device** plus an **anonymized “pattern generator” lane** that talks to external LLMs.
+IdeaGuard gives you a **safe “IP brain” on your device** plus an **anonymized “pattern generator” lane** that talks to external LLMs.
 
 ***
 
@@ -59,7 +59,7 @@ PromptSafe Studio gives you a **safe “IP brain” on your device** plus an **a
   - Jira / Linear tickets  
   - Notion / Confluence pages  
   - GitHub issues / project boards  
-- CLI and editor extensions (VS Code etc.) so every prompt from your dev tools can pass through PromptSafe Studio first.
+- CLI and editor extensions (VS Code etc.) so every prompt from your dev tools can pass through IdeaGuard first.
 
 ***
 
